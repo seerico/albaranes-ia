@@ -1,0 +1,2780 @@
+[
+  {
+    "id": 14872,
+    "nombre": "Azucar 5kg",
+    "unidad": "1 Kg",
+    "stock": 9.86
+  },
+  {
+    "id": 14921,
+    "nombre": "Gaseosa 500ml",
+    "unidad": "Unidad",
+    "stock": 12.0
+  },
+  {
+    "id": 14863,
+    "nombre": "Hierbabuena",
+    "unidad": "1 Kg",
+    "stock": -188.0
+  },
+  {
+    "id": 14866,
+    "nombre": "Lima",
+    "unidad": "1 Kg",
+    "stock": 0.0
+  },
+  {
+    "id": 18229,
+    "nombre": "others",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 17168,
+    "nombre": "davinci cream",
+    "unidad": "1 Litro",
+    "stock": 7.0
+  },
+  {
+    "id": 17171,
+    "nombre": "davinci Frutos Rojos",
+    "unidad": "1 Litro",
+    "stock": 0.0
+  },
+  {
+    "id": 17170,
+    "nombre": "davinci Mango",
+    "unidad": "1 Litro",
+    "stock": 1.0
+  },
+  {
+    "id": 17169,
+    "nombre": "davinci strawberry",
+    "unidad": "1 Litro",
+    "stock": 0.0
+  },
+  {
+    "id": 18238,
+    "nombre": "Doble carga",
+    "unidad": "Unidad",
+    "stock": -1.0
+  },
+  {
+    "id": 14959,
+    "nombre": "leche avena",
+    "unidad": "Unidad",
+    "stock": 65.0
+  },
+  {
+    "id": 14957,
+    "nombre": "leche classi",
+    "unidad": "Unidad",
+    "stock": 2040.0
+  },
+  {
+    "id": 14956,
+    "nombre": "leche sin lac",
+    "unidad": "Unidad",
+    "stock": -215.0
+  },
+  {
+    "id": 14958,
+    "nombre": "leche soja",
+    "unidad": "Unidad",
+    "stock": -39.0
+  },
+  {
+    "id": 17172,
+    "nombre": "Matcha",
+    "unidad": "Unidad",
+    "stock": 0.62
+  },
+  {
+    "id": 16025,
+    "nombre": "SUB BAILEYS",
+    "unidad": "Unidad",
+    "stock": 31.0
+  },
+  {
+    "id": 16121,
+    "nombre": "Callos en cazuelita",
+    "unidad": "Unidad",
+    "stock": -6.0
+  },
+  {
+    "id": 16129,
+    "nombre": "Cazuela Albóndigas",
+    "unidad": "Unidad",
+    "stock": -1.0
+  },
+  {
+    "id": 16124,
+    "nombre": "Cazuela chorizillo a sidra",
+    "unidad": "Unidad",
+    "stock": -2.0
+  },
+  {
+    "id": 16120,
+    "nombre": "Cazuela Chorizo Criollo",
+    "unidad": "Unidad",
+    "stock": -1.0
+  },
+  {
+    "id": 16123,
+    "nombre": "Cazuela picadillo",
+    "unidad": "Unidad",
+    "stock": -2.0
+  },
+  {
+    "id": 16130,
+    "nombre": "Cazuelita pincho 1€",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 16122,
+    "nombre": "Oreja",
+    "unidad": "Unidad",
+    "stock": -1.0
+  },
+  {
+    "id": 17188,
+    "nombre": "18/70 (Tercio)",
+    "unidad": "Unidad",
+    "stock": -880.0
+  },
+  {
+    "id": 14854,
+    "nombre": "18/70 Barril",
+    "unidad": "Barril 30L",
+    "stock": 0.745
+  },
+  {
+    "id": 16101,
+    "nombre": "1906",
+    "unidad": "Unidad",
+    "stock": -423.0
+  },
+  {
+    "id": 17155,
+    "nombre": "1906 RED",
+    "unidad": "Unidad",
+    "stock": 20.0
+  },
+  {
+    "id": 14852,
+    "nombre": "AGUILA BARRIL",
+    "unidad": "Barril 30L",
+    "stock": -45.21
+  },
+  {
+    "id": 17187,
+    "nombre": "Aguila Dorada (Tercio)",
+    "unidad": "Unidad",
+    "stock": -192.0
+  },
+  {
+    "id": 17189,
+    "nombre": "Aguila SIN FILTRAR",
+    "unidad": "Unidad",
+    "stock": -24.0
+  },
+  {
+    "id": 17193,
+    "nombre": "AGUILA SIN FILTRAR 0,0",
+    "unidad": "Unidad",
+    "stock": -9.0
+  },
+  {
+    "id": 300,
+    "nombre": "ALHAMBRA",
+    "unidad": "Unidad",
+    "stock": 43.0
+  },
+  {
+    "id": 3574,
+    "nombre": "Alhambra Tostada",
+    "unidad": "Unidad",
+    "stock": 13.0
+  },
+  {
+    "id": 17204,
+    "nombre": "AMSTEL ORO 0.0 TOSTADA",
+    "unidad": "Unidad",
+    "stock": -530.0
+  },
+  {
+    "id": 17218,
+    "nombre": "Amstel Oro Barril",
+    "unidad": "Barril 30L",
+    "stock": -15.423
+  },
+  {
+    "id": 17190,
+    "nombre": "AMSTEL ORO TOSTADA",
+    "unidad": "Unidad",
+    "stock": -177.0
+  },
+  {
+    "id": 17201,
+    "nombre": "Amstel Radler",
+    "unidad": "Unidad",
+    "stock": -401.0
+  },
+  {
+    "id": 17202,
+    "nombre": "Amstel Radler 00",
+    "unidad": "Unidad",
+    "stock": -160.0
+  },
+  {
+    "id": 17152,
+    "nombre": "Casera",
+    "unidad": "Unidad",
+    "stock": -6.0
+  },
+  {
+    "id": 3613,
+    "nombre": "Corona",
+    "unidad": "Unidad",
+    "stock": 26.0
+  },
+  {
+    "id": 3616,
+    "nombre": "Corona 0,0",
+    "unidad": "Unidad",
+    "stock": 12.0
+  },
+  {
+    "id": 17195,
+    "nombre": "CRUZCAMPO SIN GLUTEN",
+    "unidad": "Unidad",
+    "stock": -8.0
+  },
+  {
+    "id": 17199,
+    "nombre": "DESPERADOS",
+    "unidad": "Unidad",
+    "stock": -71.0
+  },
+  {
+    "id": 10734,
+    "nombre": "Estela Artois",
+    "unidad": "Unidad",
+    "stock": 22.0
+  },
+  {
+    "id": 17185,
+    "nombre": "Estrella Galicia",
+    "unidad": "Unidad",
+    "stock": -637.0
+  },
+  {
+    "id": 16022,
+    "nombre": "Franziskaner",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 17197,
+    "nombre": "GUINNESS",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 17205,
+    "nombre": "HEINEKEN",
+    "unidad": "Unidad",
+    "stock": -179.0
+  },
+  {
+    "id": 17194,
+    "nombre": "HEINEKEN 0,0",
+    "unidad": "Unidad",
+    "stock": -161.0
+  },
+  {
+    "id": 17198,
+    "nombre": "JUDAS",
+    "unidad": "Unidad",
+    "stock": 5.0
+  },
+  {
+    "id": 17203,
+    "nombre": "Ladron de Manzanas",
+    "unidad": "Unidad",
+    "stock": 7.0
+  },
+  {
+    "id": 3466,
+    "nombre": "Leffe",
+    "unidad": "Unidad",
+    "stock": 39.0
+  },
+  {
+    "id": 144,
+    "nombre": "MAHOU",
+    "unidad": "Unidad",
+    "stock": 332.0
+  },
+  {
+    "id": 234,
+    "nombre": "MAHOU 0,0",
+    "unidad": "Unidad",
+    "stock": 190.0
+  },
+  {
+    "id": 14969,
+    "nombre": "Mahou Barrica",
+    "unidad": "Unidad",
+    "stock": 9.0
+  },
+  {
+    "id": 2407,
+    "nombre": "Mahou IPA",
+    "unidad": "Unidad",
+    "stock": 3.0
+  },
+  {
+    "id": 16127,
+    "nombre": "Mahou Reserva",
+    "unidad": "Unidad",
+    "stock": 33.0
+  },
+  {
+    "id": 12763,
+    "nombre": "Mahou Rose",
+    "unidad": "Unidad",
+    "stock": 10.0
+  },
+  {
+    "id": 12760,
+    "nombre": "Mahou sin filtrar",
+    "unidad": "Unidad",
+    "stock": 37.0
+  },
+  {
+    "id": 1330,
+    "nombre": "Mahou sin gluten",
+    "unidad": "Unidad",
+    "stock": 4.0
+  },
+  {
+    "id": 8694,
+    "nombre": "Negra modelo",
+    "unidad": "Unidad",
+    "stock": 7.0
+  },
+  {
+    "id": 17196,
+    "nombre": "PAULANER",
+    "unidad": "Unidad",
+    "stock": -64.0
+  },
+  {
+    "id": 14823,
+    "nombre": "Sidra Angelón Limón",
+    "unidad": "Unidad",
+    "stock": 92.0
+  },
+  {
+    "id": 3434,
+    "nombre": "Bloody Mary",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 14864,
+    "nombre": "Hielo picado",
+    "unidad": "1 Kg",
+    "stock": -4.4
+  },
+  {
+    "id": 14982,
+    "nombre": "Tequila",
+    "unidad": "Unidad",
+    "stock": 32.0
+  },
+  {
+    "id": 18228,
+    "nombre": "Tom Collins",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 148,
+    "nombre": "ANCHOAS",
+    "unidad": "Unidad",
+    "stock": 12.0
+  },
+  {
+    "id": 16015,
+    "nombre": "Bonito Salsa Asturina",
+    "unidad": "Unidad",
+    "stock": 1.0
+  },
+  {
+    "id": 3426,
+    "nombre": "Boquerones",
+    "unidad": "Unidad",
+    "stock": 8.0
+  },
+  {
+    "id": 16003,
+    "nombre": "Cebolla Carne",
+    "unidad": "Unidad",
+    "stock": 3.0
+  },
+  {
+    "id": 2370,
+    "nombre": "Cebolla centollo",
+    "unidad": "Unidad",
+    "stock": -5.0
+  },
+  {
+    "id": 2372,
+    "nombre": "Cebollas bonito",
+    "unidad": "Unidad",
+    "stock": 1.0
+  },
+  {
+    "id": 17173,
+    "nombre": "Cebollas Picadillo",
+    "unidad": "Unidad",
+    "stock": 3.0
+  },
+  {
+    "id": 16009,
+    "nombre": "Codillo",
+    "unidad": "Unidad",
+    "stock": -3.0
+  },
+  {
+    "id": 16008,
+    "nombre": "Costilla BBQ",
+    "unidad": "Unidad",
+    "stock": -14.0
+  },
+  {
+    "id": 16016,
+    "nombre": "Fabada Asturiana",
+    "unidad": "Unidad",
+    "stock": 1.0
+  },
+  {
+    "id": 16014,
+    "nombre": "Fabes con Almejes",
+    "unidad": "Unidad",
+    "stock": 1.0
+  },
+  {
+    "id": 150,
+    "nombre": "MEJILLON Grande",
+    "unidad": "Unidad",
+    "stock": -3.0
+  },
+  {
+    "id": 286,
+    "nombre": "MEJILLON Pequeña",
+    "unidad": "Unidad",
+    "stock": 14.0
+  },
+  {
+    "id": 6674,
+    "nombre": "Merluza",
+    "unidad": "Unidad",
+    "stock": 4.0
+  },
+  {
+    "id": 289,
+    "nombre": "MORCILLA DE LEON",
+    "unidad": "Unidad",
+    "stock": 86.562
+  },
+  {
+    "id": 3430,
+    "nombre": "Octavilla de anchoa",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 290,
+    "nombre": "PASTEL DE ANCHOAS",
+    "unidad": "Unidad",
+    "stock": 3.0
+  },
+  {
+    "id": 291,
+    "nombre": "PASTEL DE CABRACHO",
+    "unidad": "Unidad",
+    "stock": 2.0
+  },
+  {
+    "id": 288,
+    "nombre": "PASTEL DE CENTOLLO",
+    "unidad": "Unidad",
+    "stock": 7.0
+  },
+  {
+    "id": 14895,
+    "nombre": "Pimientos Atún",
+    "unidad": "Unidad",
+    "stock": 2.0
+  },
+  {
+    "id": 14890,
+    "nombre": "Pimientos Bacalao",
+    "unidad": "Unidad",
+    "stock": 9.0
+  },
+  {
+    "id": 16004,
+    "nombre": "Pimientos Cabrales",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 14891,
+    "nombre": "Pimientos Carne",
+    "unidad": "Unidad",
+    "stock": 4.0
+  },
+  {
+    "id": 16005,
+    "nombre": "Pimientos Centollo",
+    "unidad": "Unidad",
+    "stock": 3.0
+  },
+  {
+    "id": 14892,
+    "nombre": "Pimientos Chipirón",
+    "unidad": "Unidad",
+    "stock": 11.0
+  },
+  {
+    "id": 303,
+    "nombre": "Pimientos Jamón",
+    "unidad": "Unidad",
+    "stock": 5.0
+  },
+  {
+    "id": 16006,
+    "nombre": "Pimientos Oricios",
+    "unidad": "Unidad",
+    "stock": 2.0
+  },
+  {
+    "id": 14893,
+    "nombre": "Pimientos Txangurro",
+    "unidad": "Unidad",
+    "stock": 7.0
+  },
+  {
+    "id": 14894,
+    "nombre": "Pimientos Vegano",
+    "unidad": "Unidad",
+    "stock": 8.0
+  },
+  {
+    "id": 16007,
+    "nombre": "Pote Asturiano",
+    "unidad": "Unidad",
+    "stock": -4.0
+  },
+  {
+    "id": 149,
+    "nombre": "TRONCO DE BONITO",
+    "unidad": "Unidad",
+    "stock": 4.0
+  },
+  {
+    "id": 287,
+    "nombre": "VENTRESCA",
+    "unidad": "Unidad",
+    "stock": 7.0
+  },
+  {
+    "id": 6675,
+    "nombre": "Xarda escabeche",
+    "unidad": "Unidad",
+    "stock": 1.0
+  },
+  {
+    "id": 2380,
+    "nombre": "Zamburiñas",
+    "unidad": "Unidad",
+    "stock": 11.0
+  },
+  {
+    "id": 14847,
+    "nombre": "Ambientador",
+    "unidad": "Unidad",
+    "stock": 9.0
+  },
+  {
+    "id": 14984,
+    "nombre": "Bayeta Colores",
+    "unidad": "Unidad",
+    "stock": 56.0
+  },
+  {
+    "id": 14941,
+    "nombre": "Bayeta Negra",
+    "unidad": "Unidad",
+    "stock": 102.0
+  },
+  {
+    "id": 14838,
+    "nombre": "Bobina Aluminio",
+    "unidad": "Unidad",
+    "stock": 13.0
+  },
+  {
+    "id": 14846,
+    "nombre": "Bolsas Basura 55*60",
+    "unidad": "Unidad",
+    "stock": 86.0
+  },
+  {
+    "id": 14840,
+    "nombre": "Bolsas Camiseta 35*50",
+    "unidad": "Unidad",
+    "stock": 178.0
+  },
+  {
+    "id": 14843,
+    "nombre": "Envases 1L",
+    "unidad": "Unidad",
+    "stock": 56.0
+  },
+  {
+    "id": 14844,
+    "nombre": "Envases 2L",
+    "unidad": "Unidad",
+    "stock": 54.0
+  },
+  {
+    "id": 17182,
+    "nombre": "estropajo fibra",
+    "unidad": "Unidad",
+    "stock": 36.0
+  },
+  {
+    "id": 3511,
+    "nombre": "fairy 5L",
+    "unidad": "Unidad",
+    "stock": 23.0
+  },
+  {
+    "id": 14828,
+    "nombre": "Fregasuelos floral 5L",
+    "unidad": "Unidad",
+    "stock": 29.0
+  },
+  {
+    "id": 14829,
+    "nombre": "Jabon manos baño 5L",
+    "unidad": "Unidad",
+    "stock": 3.5
+  },
+  {
+    "id": 3507,
+    "nombre": "Lejia Normal 2L (Caja 6)",
+    "unidad": "Unidad",
+    "stock": 330.0
+  },
+  {
+    "id": 14869,
+    "nombre": "Limpiador WC Pino 1L",
+    "unidad": "Unidad",
+    "stock": 18.0
+  },
+  {
+    "id": 14827,
+    "nombre": "Liquido abrillantador 5L",
+    "unidad": "Unidad",
+    "stock": 29.0
+  },
+  {
+    "id": 14831,
+    "nombre": "Liquido lavavajillas 6KG",
+    "unidad": "Unidad",
+    "stock": 28.0
+  },
+  {
+    "id": 14839,
+    "nombre": "Litos Azul",
+    "unidad": "Unidad",
+    "stock": 26.0
+  },
+  {
+    "id": 14974,
+    "nombre": "Mantelillo Impreso",
+    "unidad": "Unidad",
+    "stock": 6.0
+  },
+  {
+    "id": 14870,
+    "nombre": "Mocho Fregona algodón",
+    "unidad": "Unidad",
+    "stock": 21.0
+  },
+  {
+    "id": 14871,
+    "nombre": "Nanas Acero 10pc",
+    "unidad": "Unidad",
+    "stock": 3.0
+  },
+  {
+    "id": 14841,
+    "nombre": "Pajitas Kraft",
+    "unidad": "Unidad",
+    "stock": 41.0
+  },
+  {
+    "id": 14832,
+    "nombre": "Papel Higiénico",
+    "unidad": "Unidad",
+    "stock": 195.5
+  },
+  {
+    "id": 14830,
+    "nombre": "Quita grasas guiplas 5L",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 15992,
+    "nombre": "Recojedor",
+    "unidad": "Unidad",
+    "stock": 1.0
+  },
+  {
+    "id": 16079,
+    "nombre": "Rollo expandido negro",
+    "unidad": "Unidad",
+    "stock": 2.0
+  },
+  {
+    "id": 14837,
+    "nombre": "Rollo Film 30*300",
+    "unidad": "Unidad",
+    "stock": 42.0
+  },
+  {
+    "id": 14833,
+    "nombre": "Rollo Secamanos",
+    "unidad": "Unidad",
+    "stock": 273.0
+  },
+  {
+    "id": 14845,
+    "nombre": "Sacos Basura 85*105",
+    "unidad": "Unidad",
+    "stock": 173.0
+  },
+  {
+    "id": 14940,
+    "nombre": "Salvauñas",
+    "unidad": "Unidad",
+    "stock": 62.0
+  },
+  {
+    "id": 14835,
+    "nombre": "Serv. 20x20",
+    "unidad": "Unidad",
+    "stock": 23.0
+  },
+  {
+    "id": 14834,
+    "nombre": "Serv. 40x40",
+    "unidad": "Unidad",
+    "stock": 29.0
+  },
+  {
+    "id": 14836,
+    "nombre": "Serv. AL PESO",
+    "unidad": "Unidad",
+    "stock": 17.0
+  },
+  {
+    "id": 16126,
+    "nombre": "sudadera",
+    "unidad": "Unidad",
+    "stock": 1.0
+  },
+  {
+    "id": 17146,
+    "nombre": "super aspitos",
+    "unidad": "Unidad",
+    "stock": 375.0
+  },
+  {
+    "id": 14939,
+    "nombre": "Zetas Secamanos",
+    "unidad": "Unidad",
+    "stock": 360.0
+  },
+  {
+    "id": 17209,
+    "nombre": "Aceituna Gazpacha cubo 7,8K",
+    "unidad": "Unidad",
+    "stock": 3.0
+  },
+  {
+    "id": 17208,
+    "nombre": "Aceituna Manzanilla cubo 4,4K",
+    "unidad": "Unidad",
+    "stock": 4.0
+  },
+  {
+    "id": 14800,
+    "nombre": "Alitas de pollo (BOLSA)",
+    "unidad": "Unidad",
+    "stock": -240.0
+  },
+  {
+    "id": 18240,
+    "nombre": "Chorizo tipo casero Ocal",
+    "unidad": "1 Kg",
+    "stock": 0.0
+  },
+  {
+    "id": 18239,
+    "nombre": "Chorizo tipo casero picante",
+    "unidad": "1 Kg",
+    "stock": 0.0
+  },
+  {
+    "id": 17147,
+    "nombre": "coctel 1KG",
+    "unidad": "Unidad",
+    "stock": 123.0
+  },
+  {
+    "id": 14851,
+    "nombre": "Jamon Pincho",
+    "unidad": "1 Kg",
+    "stock": 3.035
+  },
+  {
+    "id": 14968,
+    "nombre": "nuggets de pollo",
+    "unidad": "Unidad",
+    "stock": 18.0
+  },
+  {
+    "id": 14848,
+    "nombre": "Queso Pincho",
+    "unidad": "1 Kg",
+    "stock": 488.432
+  },
+  {
+    "id": 14911,
+    "nombre": "Bacon Grill",
+    "unidad": "1 Kg",
+    "stock": 135.646
+  },
+  {
+    "id": 14903,
+    "nombre": "Bizcocho casero",
+    "unidad": "Unidad",
+    "stock": -138.85
+  },
+  {
+    "id": 17178,
+    "nombre": "Bocata Criollo",
+    "unidad": "Unidad",
+    "stock": -8.0
+  },
+  {
+    "id": 16131,
+    "nombre": "Bocata Jamon y Queso",
+    "unidad": "Unidad",
+    "stock": -56.0
+  },
+  {
+    "id": 17225,
+    "nombre": "bolleria",
+    "unidad": "Unidad",
+    "stock": 15.0
+  },
+  {
+    "id": 17212,
+    "nombre": "Caracola",
+    "unidad": "Unidad",
+    "stock": -8.0
+  },
+  {
+    "id": 14801,
+    "nombre": "Croasant",
+    "unidad": "Unidad",
+    "stock": -221.0
+  },
+  {
+    "id": 17215,
+    "nombre": "Croissant Almendras",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 17179,
+    "nombre": "Croissant Manteca Relleno",
+    "unidad": "Unidad",
+    "stock": -2.0
+  },
+  {
+    "id": 16031,
+    "nombre": "Croissant Relleno",
+    "unidad": "Unidad",
+    "stock": -30.0
+  },
+  {
+    "id": 16065,
+    "nombre": "Donuts",
+    "unidad": "Unidad",
+    "stock": -87.0
+  },
+  {
+    "id": 16083,
+    "nombre": "Jamon Serano",
+    "unidad": "1 Kg",
+    "stock": 77.53
+  },
+  {
+    "id": 14919,
+    "nombre": "Lomo (Cocina)",
+    "unidad": "1 Kg",
+    "stock": 149.563
+  },
+  {
+    "id": 17211,
+    "nombre": "Mugí",
+    "unidad": "Unidad",
+    "stock": -69.0
+  },
+  {
+    "id": 17213,
+    "nombre": "Pepito Ternera",
+    "unidad": "Unidad",
+    "stock": -7.0
+  },
+  {
+    "id": 14926,
+    "nombre": "Pincho Bacon Queso",
+    "unidad": "Unidad",
+    "stock": -952.0
+  },
+  {
+    "id": 14898,
+    "nombre": "Pincho de Tortilla",
+    "unidad": "Unidad",
+    "stock": -2299.1
+  },
+  {
+    "id": 18232,
+    "nombre": "Pincho de Tortilla Francesa",
+    "unidad": "Unidad",
+    "stock": -19.0
+  },
+  {
+    "id": 14897,
+    "nombre": "Pincho Lomo Queso",
+    "unidad": "Unidad",
+    "stock": -1553.0
+  },
+  {
+    "id": 2386,
+    "nombre": "Pincho Pollo Queso",
+    "unidad": "Unidad",
+    "stock": -2902.0
+  },
+  {
+    "id": 14918,
+    "nombre": "Pollo (Cocina)",
+    "unidad": "1 Kg",
+    "stock": 264.1
+  },
+  {
+    "id": 14910,
+    "nombre": "Queso Barra",
+    "unidad": "1 Kg",
+    "stock": 54.242
+  },
+  {
+    "id": 14905,
+    "nombre": "Tosta Jamón Desayuno",
+    "unidad": "Unidad",
+    "stock": -935.0
+  },
+  {
+    "id": 3601,
+    "nombre": "Tosta Tumaca",
+    "unidad": "Unidad",
+    "stock": -479.0
+  },
+  {
+    "id": 14904,
+    "nombre": "Tostada mermelada",
+    "unidad": "Unidad",
+    "stock": -625.0
+  },
+  {
+    "id": 151,
+    "nombre": "CECINA LEON",
+    "unidad": "1 Kg",
+    "stock": 72.103
+  },
+  {
+    "id": 16011,
+    "nombre": "Chorizo de Jabalí",
+    "unidad": "1 Kg",
+    "stock": 1.14
+  },
+  {
+    "id": 152,
+    "nombre": "Chorizo de León Dulce",
+    "unidad": "1 Kg",
+    "stock": 264.618
+  },
+  {
+    "id": 14914,
+    "nombre": "Chorizo de León Picante",
+    "unidad": "1 Kg",
+    "stock": 103.855
+  },
+  {
+    "id": 16010,
+    "nombre": "Chorizo de Toro",
+    "unidad": "1 Kg",
+    "stock": 1.89
+  },
+  {
+    "id": 294,
+    "nombre": "CHORIZO IBERICO",
+    "unidad": "1 Kg",
+    "stock": 0.285
+  },
+  {
+    "id": 154,
+    "nombre": "CHOSCO",
+    "unidad": "1 Kg",
+    "stock": 104.785
+  },
+  {
+    "id": 3602,
+    "nombre": "Herradura Chorizo Dulce",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 14915,
+    "nombre": "Herradura Chorizo Picante",
+    "unidad": "Unidad",
+    "stock": -0.38
+  },
+  {
+    "id": 14917,
+    "nombre": "Herradura Salchichón",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 155,
+    "nombre": "JAMON IBERICO",
+    "unidad": "Unidad",
+    "stock": 3.375
+  },
+  {
+    "id": 157,
+    "nombre": "LOMO DE LEON",
+    "unidad": "1 Kg",
+    "stock": 17.65
+  },
+  {
+    "id": 156,
+    "nombre": "LOMO IBERICO",
+    "unidad": "1 Kg",
+    "stock": -0.952
+  },
+  {
+    "id": 3469,
+    "nombre": "Morcón",
+    "unidad": "1 Kg",
+    "stock": 0.4
+  },
+  {
+    "id": 1341,
+    "nombre": "Paleta Iberica",
+    "unidad": "1 Kg",
+    "stock": 148.195
+  },
+  {
+    "id": 16012,
+    "nombre": "Salchichón Ciervo",
+    "unidad": "1 Kg",
+    "stock": 1.71
+  },
+  {
+    "id": 160,
+    "nombre": "SALCHICHON IBÉRICO",
+    "unidad": "1 Kg",
+    "stock": -0.82
+  },
+  {
+    "id": 14916,
+    "nombre": "SALCHICHON LEÓN",
+    "unidad": "1 Kg",
+    "stock": 313.065
+  },
+  {
+    "id": 14873,
+    "nombre": "A Miña",
+    "unidad": "Unidad",
+    "stock": 0.9
+  },
+  {
+    "id": 299,
+    "nombre": "BEEFEATER",
+    "unidad": "Unidad",
+    "stock": -4.5
+  },
+  {
+    "id": 14860,
+    "nombre": "Beefeater 0,0",
+    "unidad": "Unidad",
+    "stock": 1.8
+  },
+  {
+    "id": 3640,
+    "nombre": "Beefeater 24",
+    "unidad": "Unidad",
+    "stock": 0.9
+  },
+  {
+    "id": 14861,
+    "nombre": "Beefeater Black",
+    "unidad": "Unidad",
+    "stock": 1.2
+  },
+  {
+    "id": 3577,
+    "nombre": "Beefeater light",
+    "unidad": "Unidad",
+    "stock": 1.7
+  },
+  {
+    "id": 3584,
+    "nombre": "Beefeater Pink",
+    "unidad": "Unidad",
+    "stock": 0.14
+  },
+  {
+    "id": 266,
+    "nombre": "BOMBAY DRY",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 267,
+    "nombre": "BOMBAY SAPPHIRE",
+    "unidad": "Unidad",
+    "stock": -0.2
+  },
+  {
+    "id": 161,
+    "nombre": "BULLDOG",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 8703,
+    "nombre": "Citadelle",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 3436,
+    "nombre": "G Vine",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 163,
+    "nombre": "GIN MG",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 14858,
+    "nombre": "Gin Monkey",
+    "unidad": "Unidad",
+    "stock": 0.85
+  },
+  {
+    "id": 9715,
+    "nombre": "Gominolas",
+    "unidad": "Unidad",
+    "stock": 4.0
+  },
+  {
+    "id": 265,
+    "nombre": "GORDON´S",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 2369,
+    "nombre": "Hendricks",
+    "unidad": "Unidad",
+    "stock": 0.5
+  },
+  {
+    "id": 264,
+    "nombre": "LARIOS",
+    "unidad": "Unidad",
+    "stock": -3.38
+  },
+  {
+    "id": 1353,
+    "nombre": "Larios 12",
+    "unidad": "Unidad",
+    "stock": 2.1
+  },
+  {
+    "id": 14879,
+    "nombre": "LARIOS ROSE",
+    "unidad": "Unidad",
+    "stock": 1.4
+  },
+  {
+    "id": 8696,
+    "nombre": "London N1",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 3596,
+    "nombre": "Malfy",
+    "unidad": "Unidad",
+    "stock": 0.9
+  },
+  {
+    "id": 165,
+    "nombre": "MARTIN MILLERS",
+    "unidad": "Unidad",
+    "stock": 1.0
+  },
+  {
+    "id": 268,
+    "nombre": "NORDES",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 14814,
+    "nombre": "Orbayu gin",
+    "unidad": "Unidad",
+    "stock": 5.6
+  },
+  {
+    "id": 166,
+    "nombre": "PUERTO DE INDIAS",
+    "unidad": "Unidad",
+    "stock": 8.96
+  },
+  {
+    "id": 1355,
+    "nombre": "Roku gin",
+    "unidad": "Unidad",
+    "stock": 1.5
+  },
+  {
+    "id": 167,
+    "nombre": "SEAGRAM´S",
+    "unidad": "Unidad",
+    "stock": -2.32
+  },
+  {
+    "id": 14875,
+    "nombre": "SEAGRAM´S 0,0",
+    "unidad": "Unidad",
+    "stock": 1.2
+  },
+  {
+    "id": 10736,
+    "nombre": "Seagrams IPA",
+    "unidad": "Unidad",
+    "stock": 0.7
+  },
+  {
+    "id": 4659,
+    "nombre": "Sipsmith",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 1323,
+    "nombre": "Tanquerai Sevilla",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 168,
+    "nombre": "TANQUERAY",
+    "unidad": "Unidad",
+    "stock": 2.24
+  },
+  {
+    "id": 14878,
+    "nombre": "TANQUERAY 0.0",
+    "unidad": "Unidad",
+    "stock": 0.42
+  },
+  {
+    "id": 3439,
+    "nombre": "Tanqueray Rangpur",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 3450,
+    "nombre": "Tanqueray Ten",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 14993,
+    "nombre": "Calippo Fresa",
+    "unidad": "Unidad",
+    "stock": -3.0
+  },
+  {
+    "id": 14992,
+    "nombre": "Calippo lima limón",
+    "unidad": "Unidad",
+    "stock": 5.0
+  },
+  {
+    "id": 14994,
+    "nombre": "Cornetto Nata",
+    "unidad": "Unidad",
+    "stock": 59.0
+  },
+  {
+    "id": 15988,
+    "nombre": "Flash",
+    "unidad": "Unidad",
+    "stock": -16.0
+  },
+  {
+    "id": 14996,
+    "nombre": "Frigo Chuches",
+    "unidad": "Unidad",
+    "stock": 3.0
+  },
+  {
+    "id": 16020,
+    "nombre": "FRIGO PIE",
+    "unidad": "Unidad",
+    "stock": 23.0
+  },
+  {
+    "id": 1337,
+    "nombre": "La Ibense",
+    "unidad": "Unidad",
+    "stock": 44.0
+  },
+  {
+    "id": 14987,
+    "nombre": "Magnun Almendras",
+    "unidad": "Unidad",
+    "stock": 6.0
+  },
+  {
+    "id": 14988,
+    "nombre": "Magnun Blanco",
+    "unidad": "Unidad",
+    "stock": 28.0
+  },
+  {
+    "id": 14989,
+    "nombre": "Magnun Frac",
+    "unidad": "Unidad",
+    "stock": 7.0
+  },
+  {
+    "id": 14991,
+    "nombre": "Sandwich XXL",
+    "unidad": "Unidad",
+    "stock": 16.0
+  },
+  {
+    "id": 15987,
+    "nombre": "Tarrina Helado",
+    "unidad": "Unidad",
+    "stock": 3.0
+  },
+  {
+    "id": 17144,
+    "nombre": "Vaso 3 Chocolates",
+    "unidad": "Unidad",
+    "stock": -6.0
+  },
+  {
+    "id": 17143,
+    "nombre": "Vaso Tocinillo",
+    "unidad": "Unidad",
+    "stock": -7.0
+  },
+  {
+    "id": 17145,
+    "nombre": "Vaso Turrón",
+    "unidad": "Unidad",
+    "stock": -10.0
+  },
+  {
+    "id": 281,
+    "nombre": "ANIS",
+    "unidad": "Unidad",
+    "stock": 11.2
+  },
+  {
+    "id": 3533,
+    "nombre": "Anís de guindas",
+    "unidad": "Unidad",
+    "stock": 8.1
+  },
+  {
+    "id": 170,
+    "nombre": "BAILEYS",
+    "unidad": "Unidad",
+    "stock": 10.82
+  },
+  {
+    "id": 283,
+    "nombre": "BRANDY",
+    "unidad": "Unidad",
+    "stock": 25.24
+  },
+  {
+    "id": 16018,
+    "nombre": "Brandy Carlos I",
+    "unidad": "Unidad",
+    "stock": 0.26
+  },
+  {
+    "id": 284,
+    "nombre": "COINTREAU",
+    "unidad": "Unidad",
+    "stock": -1.209
+  },
+  {
+    "id": 172,
+    "nombre": "CREMA DE ORUJO",
+    "unidad": "Unidad",
+    "stock": 3.5
+  },
+  {
+    "id": 14927,
+    "nombre": "CREMA DE ORUJO (Panizo)",
+    "unidad": "Unidad",
+    "stock": 5.6
+  },
+  {
+    "id": 7693,
+    "nombre": "Frangelico",
+    "unidad": "Unidad",
+    "stock": 14.08
+  },
+  {
+    "id": 18231,
+    "nombre": "Gotas",
+    "unidad": "Unidad",
+    "stock": -30.0
+  },
+  {
+    "id": 279,
+    "nombre": "Jagermeister",
+    "unidad": "Unidad",
+    "stock": 7.52
+  },
+  {
+    "id": 14930,
+    "nombre": "Licor 43",
+    "unidad": "Unidad",
+    "stock": 1.32
+  },
+  {
+    "id": 14929,
+    "nombre": "Licor de Café",
+    "unidad": "Unidad",
+    "stock": 47.98
+  },
+  {
+    "id": 282,
+    "nombre": "LICOR DE HIERBAS",
+    "unidad": "Unidad",
+    "stock": -2.588
+  },
+  {
+    "id": 2385,
+    "nombre": "Orujo Blanco",
+    "unidad": "Unidad",
+    "stock": 3.4
+  },
+  {
+    "id": 14928,
+    "nombre": "Orujo Miel",
+    "unidad": "Unidad",
+    "stock": 1.04
+  },
+  {
+    "id": 2384,
+    "nombre": "Pacharan",
+    "unidad": "Unidad",
+    "stock": -0.48
+  },
+  {
+    "id": 6673,
+    "nombre": "Flan de queso",
+    "unidad": "Unidad",
+    "stock": -33.0
+  },
+  {
+    "id": 6672,
+    "nombre": "Tocinillo del cielo",
+    "unidad": "Unidad",
+    "stock": -44.0
+  },
+  {
+    "id": 186,
+    "nombre": "CABRALES",
+    "unidad": "1 Kg",
+    "stock": 26.98
+  },
+  {
+    "id": 187,
+    "nombre": "GAMONEO",
+    "unidad": "1 Kg",
+    "stock": 4.124
+  },
+  {
+    "id": 188,
+    "nombre": "LA CASITA CABRA",
+    "unidad": "1 Kg",
+    "stock": -0.855
+  },
+  {
+    "id": 11739,
+    "nombre": "Ojos del gudiana",
+    "unidad": "1 Kg",
+    "stock": 6.62
+  },
+  {
+    "id": 194,
+    "nombre": "PRIA 3 LECHES",
+    "unidad": "1 Kg",
+    "stock": 12.54
+  },
+  {
+    "id": 16021,
+    "nombre": "PRIA 3 LECHES ROJO",
+    "unidad": "1 Kg",
+    "stock": 1.11
+  },
+  {
+    "id": 16111,
+    "nombre": "Queso Azul",
+    "unidad": "1 Kg",
+    "stock": 2.135
+  },
+  {
+    "id": 12753,
+    "nombre": "Queso bufala",
+    "unidad": "1 Kg",
+    "stock": 2.375
+  },
+  {
+    "id": 14913,
+    "nombre": "Queso Chillón Curado",
+    "unidad": "1 Kg",
+    "stock": 2.94
+  },
+  {
+    "id": 12779,
+    "nombre": "Queso Chillón Manteca",
+    "unidad": "1 Kg",
+    "stock": 4.717
+  },
+  {
+    "id": 17180,
+    "nombre": "Queso chillón pimenton",
+    "unidad": "1 Kg",
+    "stock": 3.065
+  },
+  {
+    "id": 6669,
+    "nombre": "Queso chillón rojo",
+    "unidad": "1 Kg",
+    "stock": 2.259
+  },
+  {
+    "id": 6685,
+    "nombre": "Queso chillón tinto",
+    "unidad": "1 Kg",
+    "stock": 6.424
+  },
+  {
+    "id": 6684,
+    "nombre": "Queso chillón viejo",
+    "unidad": "1 Kg",
+    "stock": -0.315
+  },
+  {
+    "id": 12761,
+    "nombre": "Queso flores",
+    "unidad": "1 Kg",
+    "stock": 0.775
+  },
+  {
+    "id": 197,
+    "nombre": "VIDIAGO",
+    "unidad": "1 Kg",
+    "stock": 26.455
+  },
+  {
+    "id": 16051,
+    "nombre": "Alcachofas bacon y cebolla",
+    "unidad": "Unidad",
+    "stock": 2.0
+  },
+  {
+    "id": 16053,
+    "nombre": "Alitas BBQ",
+    "unidad": "Unidad",
+    "stock": -4.0
+  },
+  {
+    "id": 16052,
+    "nombre": "Alitas Thai Chili",
+    "unidad": "Unidad",
+    "stock": -131.0
+  },
+  {
+    "id": 16057,
+    "nombre": "Bacalao con Pisto",
+    "unidad": "Unidad",
+    "stock": -20.0
+  },
+  {
+    "id": 16080,
+    "nombre": "Bolitas Morcilla",
+    "unidad": "Unidad",
+    "stock": -5.0
+  },
+  {
+    "id": 16056,
+    "nombre": "Callos Caseros Ternera",
+    "unidad": "Unidad",
+    "stock": 14.0
+  },
+  {
+    "id": 16076,
+    "nombre": "Carrilleras Guisadas",
+    "unidad": "1 Kg",
+    "stock": 8.0
+  },
+  {
+    "id": 16055,
+    "nombre": "Chorizos sidra",
+    "unidad": "Unidad",
+    "stock": -13.0
+  },
+  {
+    "id": 16092,
+    "nombre": "Cochinillo Asado",
+    "unidad": "Unidad",
+    "stock": 2.0
+  },
+  {
+    "id": 16059,
+    "nombre": "Croquetas Cabrales",
+    "unidad": "1 Kg",
+    "stock": -16.0
+  },
+  {
+    "id": 16061,
+    "nombre": "Croquetas Cecina y Cabra",
+    "unidad": "1 Kg",
+    "stock": -19.5
+  },
+  {
+    "id": 16060,
+    "nombre": "Croquetas Chipirón",
+    "unidad": "1 Kg",
+    "stock": -33.75
+  },
+  {
+    "id": 16081,
+    "nombre": "Croquetas Compango",
+    "unidad": "1 Kg",
+    "stock": 14.5
+  },
+  {
+    "id": 16058,
+    "nombre": "Croquetas Jamón Ibérico",
+    "unidad": "1 Kg",
+    "stock": -318.75
+  },
+  {
+    "id": 17148,
+    "nombre": "Gyozas",
+    "unidad": "Unidad",
+    "stock": -71.0
+  },
+  {
+    "id": 16049,
+    "nombre": "Macarrones",
+    "unidad": "Unidad",
+    "stock": 5.0
+  },
+  {
+    "id": 17154,
+    "nombre": "MIX Croquetas",
+    "unidad": "1 Kg",
+    "stock": -133.0
+  },
+  {
+    "id": 16077,
+    "nombre": "Patata rellena toro",
+    "unidad": "1 Kg",
+    "stock": -8.2
+  },
+  {
+    "id": 16054,
+    "nombre": "Pollo al Curry",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 18242,
+    "nombre": "Rollitos Carrillera y Mango",
+    "unidad": "1 Kg",
+    "stock": -6.0
+  },
+  {
+    "id": 18243,
+    "nombre": "Rollitos Morcilla y Manzana",
+    "unidad": "1 Kg",
+    "stock": -2.0
+  },
+  {
+    "id": 16087,
+    "nombre": "Steam Dumplings",
+    "unidad": "Unidad",
+    "stock": -1.0
+  },
+  {
+    "id": 16050,
+    "nombre": "Taguatelle Marinara",
+    "unidad": "Unidad",
+    "stock": 2.0
+  },
+  {
+    "id": 16062,
+    "nombre": "Torreznos",
+    "unidad": "1 Kg",
+    "stock": -410.93
+  },
+  {
+    "id": 3632,
+    "nombre": "Agua 1/2",
+    "unidad": "Unidad",
+    "stock": 521.0
+  },
+  {
+    "id": 238,
+    "nombre": "AGUA CON GAS",
+    "unidad": "Unidad",
+    "stock": -281.1
+  },
+  {
+    "id": 14798,
+    "nombre": "Agua Grande",
+    "unidad": "Unidad",
+    "stock": 5.0
+  },
+  {
+    "id": 14789,
+    "nombre": "Aquarade Limon",
+    "unidad": "Unidad",
+    "stock": -109.0
+  },
+  {
+    "id": 14790,
+    "nombre": "Aquarade Naranja",
+    "unidad": "Unidad",
+    "stock": -39.0
+  },
+  {
+    "id": 198,
+    "nombre": "BISOLAN",
+    "unidad": "Unidad",
+    "stock": -383.0
+  },
+  {
+    "id": 236,
+    "nombre": "BITTER KAS",
+    "unidad": "Unidad",
+    "stock": -44.0
+  },
+  {
+    "id": 1358,
+    "nombre": "Cacaolat",
+    "unidad": "Unidad",
+    "stock": -115.0
+  },
+  {
+    "id": 1,
+    "nombre": "Coca Cola",
+    "unidad": "Unidad",
+    "stock": -843.0
+  },
+  {
+    "id": 295,
+    "nombre": "COCA COLA ZERO",
+    "unidad": "Unidad",
+    "stock": 14.0
+  },
+  {
+    "id": 17186,
+    "nombre": "Fuensanta Multifrutas",
+    "unidad": "Unidad",
+    "stock": 182.0
+  },
+  {
+    "id": 17136,
+    "nombre": "Gaseosa",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 14797,
+    "nombre": "Kas Limón",
+    "unidad": "Unidad",
+    "stock": -21.0
+  },
+  {
+    "id": 14796,
+    "nombre": "Kas Naranja",
+    "unidad": "Unidad",
+    "stock": -46.0
+  },
+  {
+    "id": 3566,
+    "nombre": "Lata Coca-cola",
+    "unidad": "Unidad",
+    "stock": -61.0
+  },
+  {
+    "id": 17153,
+    "nombre": "Lata Coca-cola Zero",
+    "unidad": "Unidad",
+    "stock": 4.0
+  },
+  {
+    "id": 8,
+    "nombre": "LIPTON",
+    "unidad": "Unidad",
+    "stock": -268.0
+  },
+  {
+    "id": 17221,
+    "nombre": "Lipton Maracuyá",
+    "unidad": "Unidad",
+    "stock": -92.0
+  },
+  {
+    "id": 13,
+    "nombre": "Mosto",
+    "unidad": "Unidad",
+    "stock": -213.0
+  },
+  {
+    "id": 14791,
+    "nombre": "Pepsi",
+    "unidad": "Unidad",
+    "stock": 24.0
+  },
+  {
+    "id": 14795,
+    "nombre": "Pepsi 0,0",
+    "unidad": "Unidad",
+    "stock": 5.935
+  },
+  {
+    "id": 14792,
+    "nombre": "Pepsi Grande",
+    "unidad": "Unidad",
+    "stock": -24.0
+  },
+  {
+    "id": 14794,
+    "nombre": "Pepsi Zero",
+    "unidad": "Unidad",
+    "stock": -60.0
+  },
+  {
+    "id": 201,
+    "nombre": "RED BULL",
+    "unidad": "Unidad",
+    "stock": -50.0
+  },
+  {
+    "id": 14973,
+    "nombre": "Schweppes Limon",
+    "unidad": "Unidad",
+    "stock": 13.0
+  },
+  {
+    "id": 14972,
+    "nombre": "Schweppes Naranja",
+    "unidad": "Unidad",
+    "stock": 16.0
+  },
+  {
+    "id": 14971,
+    "nombre": "Schweppes Wild Berry",
+    "unidad": "Unidad",
+    "stock": 24.0
+  },
+  {
+    "id": 14793,
+    "nombre": "Seven up",
+    "unidad": "Unidad",
+    "stock": 51.0
+  },
+  {
+    "id": 7,
+    "nombre": "Tonica Schweppes",
+    "unidad": "Unidad",
+    "stock": -325.0
+  },
+  {
+    "id": 14855,
+    "nombre": "Tonica Schweppes Premium",
+    "unidad": "Unidad",
+    "stock": 30.0
+  },
+  {
+    "id": 14856,
+    "nombre": "Zumo Manzana (Trina)",
+    "unidad": "Unidad",
+    "stock": -74.2
+  },
+  {
+    "id": 14808,
+    "nombre": "zumo melocoton",
+    "unidad": "Unidad",
+    "stock": -135.0
+  },
+  {
+    "id": 3628,
+    "nombre": "Zumo piña",
+    "unidad": "Unidad",
+    "stock": -51.0
+  },
+  {
+    "id": 3627,
+    "nombre": "Zumo tomate",
+    "unidad": "Unidad",
+    "stock": -9.0
+  },
+  {
+    "id": 17138,
+    "nombre": "AREHUCA",
+    "unidad": "Unidad",
+    "stock": -1.28
+  },
+  {
+    "id": 93,
+    "nombre": "Bacardi",
+    "unidad": "Unidad",
+    "stock": 1.55
+  },
+  {
+    "id": 204,
+    "nombre": "BACARDI LIMON",
+    "unidad": "Unidad",
+    "stock": 3.3
+  },
+  {
+    "id": 17176,
+    "nombre": "Barceló",
+    "unidad": "Unidad",
+    "stock": -0.5
+  },
+  {
+    "id": 16104,
+    "nombre": "Bermudez",
+    "unidad": "Unidad",
+    "stock": 0.2
+  },
+  {
+    "id": 90,
+    "nombre": "Brugal",
+    "unidad": "Unidad",
+    "stock": 7.44
+  },
+  {
+    "id": 3550,
+    "nombre": "Brugal 1888",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 14865,
+    "nombre": "Brugal Blanco",
+    "unidad": "Unidad",
+    "stock": -8.88
+  },
+  {
+    "id": 3641,
+    "nombre": "Brugal extraviejo",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 88,
+    "nombre": "Cacique",
+    "unidad": "Unidad",
+    "stock": 0.12
+  },
+  {
+    "id": 275,
+    "nombre": "CACIQUE 500",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 274,
+    "nombre": "CAPITAN MORGAN",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 3539,
+    "nombre": "Diplomático",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 14944,
+    "nombre": "Ferri Blanco",
+    "unidad": "Unidad",
+    "stock": 10.9
+  },
+  {
+    "id": 16019,
+    "nombre": "FLOR DE CAÑA",
+    "unidad": "Unidad",
+    "stock": 1.2
+  },
+  {
+    "id": 11747,
+    "nombre": "Habana Maestros",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 276,
+    "nombre": "HAVANA 7",
+    "unidad": "Unidad",
+    "stock": 1.02
+  },
+  {
+    "id": 14859,
+    "nombre": "Malibu",
+    "unidad": "Unidad",
+    "stock": 1.3
+  },
+  {
+    "id": 2390,
+    "nombre": "MATUSALEN",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 307,
+    "nombre": "Matusalen 15",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 3465,
+    "nombre": "Matusalén 7",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 18230,
+    "nombre": "Negrita",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 273,
+    "nombre": "SANTA TERESA",
+    "unidad": "Unidad",
+    "stock": 1.44
+  },
+  {
+    "id": 14880,
+    "nombre": "SANTA TERESA 1796",
+    "unidad": "Unidad",
+    "stock": 1.0
+  },
+  {
+    "id": 277,
+    "nombre": "ZACAPA",
+    "unidad": "Unidad",
+    "stock": 0.82
+  },
+  {
+    "id": 14908,
+    "nombre": "Atún bolsa",
+    "unidad": "Unidad",
+    "stock": 104.02
+  },
+  {
+    "id": 14889,
+    "nombre": "Cebolla caramelizada",
+    "unidad": "Unidad",
+    "stock": 122.87
+  },
+  {
+    "id": 14922,
+    "nombre": "Pan Tosta",
+    "unidad": "Unidad",
+    "stock": 372.5
+  },
+  {
+    "id": 14935,
+    "nombre": "Pimientos en tiras",
+    "unidad": "Unidad",
+    "stock": -55.2
+  },
+  {
+    "id": 14909,
+    "nombre": "Rulo Cabra Paja",
+    "unidad": "Unidad",
+    "stock": 198.08
+  },
+  {
+    "id": 6678,
+    "nombre": "Sobrasada",
+    "unidad": "1 Kg",
+    "stock": 12.66
+  },
+  {
+    "id": 3571,
+    "nombre": "Tosta bonito",
+    "unidad": "Unidad",
+    "stock": -21.0
+  },
+  {
+    "id": 3573,
+    "nombre": "Tosta Cecina",
+    "unidad": "Unidad",
+    "stock": -91.1
+  },
+  {
+    "id": 3572,
+    "nombre": "Tosta morcilla",
+    "unidad": "Unidad",
+    "stock": -26.0
+  },
+  {
+    "id": 6676,
+    "nombre": "Tosta sobrasada",
+    "unidad": "Unidad",
+    "stock": -4.0
+  },
+  {
+    "id": 6677,
+    "nombre": "Tosta sobrasada/rulo cabra",
+    "unidad": "Unidad",
+    "stock": -6.0
+  },
+  {
+    "id": 14980,
+    "nombre": "Aceitunas",
+    "unidad": "Unidad",
+    "stock": 7.0
+  },
+  {
+    "id": 16075,
+    "nombre": "Cesta de Navidad",
+    "unidad": "Unidad",
+    "stock": 100.0
+  },
+  {
+    "id": 14817,
+    "nombre": "Chaskis Barbacoa",
+    "unidad": "Unidad",
+    "stock": 61.0
+  },
+  {
+    "id": 14816,
+    "nombre": "Chaskis Clasicos",
+    "unidad": "Unidad",
+    "stock": -192.0
+  },
+  {
+    "id": 14815,
+    "nombre": "Jumpers",
+    "unidad": "Unidad",
+    "stock": -92.0
+  },
+  {
+    "id": 14986,
+    "nombre": "Nuggets (12Und)",
+    "unidad": "Unidad",
+    "stock": -24.0
+  },
+  {
+    "id": 17220,
+    "nombre": "palomitas colores",
+    "unidad": "Unidad",
+    "stock": -7.0
+  },
+  {
+    "id": 15995,
+    "nombre": "Patatitas Marina",
+    "unidad": "Unidad",
+    "stock": 132.0
+  },
+  {
+    "id": 14976,
+    "nombre": "Sidra Angelón Natural",
+    "unidad": "Unidad",
+    "stock": 18.0
+  },
+  {
+    "id": 16039,
+    "nombre": "Zumo Manzana 1L",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 16037,
+    "nombre": "Zumo Melocoton 1L",
+    "unidad": "Unidad",
+    "stock": 12.0
+  },
+  {
+    "id": 16048,
+    "nombre": "Zumo mini",
+    "unidad": "Unidad",
+    "stock": 30.0
+  },
+  {
+    "id": 16038,
+    "nombre": "Zumo Naranja 1L",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 16036,
+    "nombre": "Zumo piña 1L",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 2381,
+    "nombre": "Aperol",
+    "unidad": "Unidad",
+    "stock": -5.37
+  },
+  {
+    "id": 4661,
+    "nombre": "Campari",
+    "unidad": "Unidad",
+    "stock": 1.15
+  },
+  {
+    "id": 17214,
+    "nombre": "Cinzano",
+    "unidad": "unidad",
+    "stock": 9.65
+  },
+  {
+    "id": 18225,
+    "nombre": "Cinzano Blanco",
+    "unidad": "unidad",
+    "stock": 5.53
+  },
+  {
+    "id": 3428,
+    "nombre": "Combinado martini",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 174,
+    "nombre": "IZAGUIRRE",
+    "unidad": "Unidad",
+    "stock": -0.95
+  },
+  {
+    "id": 3586,
+    "nombre": "Izaguirre blanco",
+    "unidad": "Unidad",
+    "stock": 8.85
+  },
+  {
+    "id": 14818,
+    "nombre": "IZAGUIRRE RESERVA",
+    "unidad": "Unidad",
+    "stock": -38.95
+  },
+  {
+    "id": 14881,
+    "nombre": "Martini Blanco",
+    "unidad": "unidad",
+    "stock": -16.79
+  },
+  {
+    "id": 71,
+    "nombre": "Martini Rosso",
+    "unidad": "unidad",
+    "stock": -52.98
+  },
+  {
+    "id": 8695,
+    "nombre": "Martini SIN",
+    "unidad": "Unidad",
+    "stock": 0.4
+  },
+  {
+    "id": 14887,
+    "nombre": "Petroni Aperitivo",
+    "unidad": "Unidad",
+    "stock": 13.3
+  },
+  {
+    "id": 14886,
+    "nombre": "Petroni Bitter",
+    "unidad": "Unidad",
+    "stock": -0.05
+  },
+  {
+    "id": 14885,
+    "nombre": "Petroni Blanco",
+    "unidad": "Unidad",
+    "stock": -1.8
+  },
+  {
+    "id": 308,
+    "nombre": "Petroni Rojo",
+    "unidad": "Unidad",
+    "stock": -37.55
+  },
+  {
+    "id": 3567,
+    "nombre": "Pico Fino",
+    "unidad": "Unidad",
+    "stock": -4.1
+  },
+  {
+    "id": 14882,
+    "nombre": "Pico Fino Naranja",
+    "unidad": "Unidad",
+    "stock": -1.04
+  },
+  {
+    "id": 280,
+    "nombre": "VERMOUTH SOLERA",
+    "unidad": "Unidad",
+    "stock": 4.279
+  },
+  {
+    "id": 16001,
+    "nombre": "Vermut de Sidra",
+    "unidad": "Unidad",
+    "stock": -1.3
+  },
+  {
+    "id": 211,
+    "nombre": "ALBARIÑO",
+    "unidad": "Botella 750ml",
+    "stock": -61.0
+  },
+  {
+    "id": 3591,
+    "nombre": "Azpilicueta",
+    "unidad": "Botella 750ml",
+    "stock": -115.4
+  },
+  {
+    "id": 11751,
+    "nombre": "Braco",
+    "unidad": "Botella 750ml",
+    "stock": -0.8
+  },
+  {
+    "id": 254,
+    "nombre": "CAVA",
+    "unidad": "Botella 750ml",
+    "stock": 5.28
+  },
+  {
+    "id": 14950,
+    "nombre": "copas de vino",
+    "unidad": "Unidad",
+    "stock": 336.0
+  },
+  {
+    "id": 216,
+    "nombre": "COSECHERO",
+    "unidad": "Botella 750ml",
+    "stock": 132.0
+  },
+  {
+    "id": 16078,
+    "nombre": "Fuentespina",
+    "unidad": "Botella 750ml",
+    "stock": -251.8
+  },
+  {
+    "id": 1335,
+    "nombre": "Godello",
+    "unidad": "Botella 750ml",
+    "stock": -271.8
+  },
+  {
+    "id": 17175,
+    "nombre": "Impresiones",
+    "unidad": "Botella 750ml",
+    "stock": 4.0
+  },
+  {
+    "id": 16074,
+    "nombre": "Lopez de Haro",
+    "unidad": "Botella 750ml",
+    "stock": 13.6
+  },
+  {
+    "id": 249,
+    "nombre": "MAR DE FRADES",
+    "unidad": "Unidad",
+    "stock": 3.8
+  },
+  {
+    "id": 16029,
+    "nombre": "Marques Vizhoja",
+    "unidad": "Botella 750ml",
+    "stock": 9.2
+  },
+  {
+    "id": 18253,
+    "nombre": "Mencía",
+    "unidad": "Botella 750ml",
+    "stock": 0.0
+  },
+  {
+    "id": 219,
+    "nombre": "MOSCATO",
+    "unidad": "Botella 750ml",
+    "stock": -56.6
+  },
+  {
+    "id": 17216,
+    "nombre": "MURIEL",
+    "unidad": "Unidad",
+    "stock": -139.0
+  },
+  {
+    "id": 221,
+    "nombre": "PRIETO PICUDO",
+    "unidad": "Botella 750ml",
+    "stock": -49.4
+  },
+  {
+    "id": 16043,
+    "nombre": "Ramon Bilbao Crianza",
+    "unidad": "Unidad",
+    "stock": -14.6
+  },
+  {
+    "id": 12780,
+    "nombre": "Ramón Bilbao Garnacha",
+    "unidad": "Botella 750ml",
+    "stock": -5.4
+  },
+  {
+    "id": 1356,
+    "nombre": "Rosado Navarra",
+    "unidad": "Botella 750ml",
+    "stock": -50.6
+  },
+  {
+    "id": 223,
+    "nombre": "RUEDA",
+    "unidad": "Botella 750ml",
+    "stock": -148.8
+  },
+  {
+    "id": 17183,
+    "nombre": "Sanson",
+    "unidad": "Unidad",
+    "stock": -5.0
+  },
+  {
+    "id": 224,
+    "nombre": "TIO PEPE",
+    "unidad": "Unidad",
+    "stock": 0.2
+  },
+  {
+    "id": 18227,
+    "nombre": "Toro",
+    "unidad": "Botella 750ml",
+    "stock": -4.6
+  },
+  {
+    "id": 13783,
+    "nombre": "Turbio",
+    "unidad": "Botella 750ml",
+    "stock": -66.4
+  },
+  {
+    "id": 17224,
+    "nombre": "vaso chupito",
+    "unidad": "Unidad",
+    "stock": 12.0
+  },
+  {
+    "id": 16072,
+    "nombre": "vaso sidra",
+    "unidad": "Unidad",
+    "stock": 114.0
+  },
+  {
+    "id": 14857,
+    "nombre": "Vilano Roble",
+    "unidad": "Botella 750ml",
+    "stock": 27.4
+  },
+  {
+    "id": 18226,
+    "nombre": "Absolute",
+    "unidad": "Unidad",
+    "stock": -0.48
+  },
+  {
+    "id": 271,
+    "nombre": "CIROC",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 100,
+    "nombre": "Eristoff",
+    "unidad": "Unidad",
+    "stock": -1.83
+  },
+  {
+    "id": 226,
+    "nombre": "ERISTOFF BLACK",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 272,
+    "nombre": "GREYGOOS",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 270,
+    "nombre": "SMIRNOFF",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 14874,
+    "nombre": "100 Pipers",
+    "unidad": "Unidad",
+    "stock": 0.32
+  },
+  {
+    "id": 79,
+    "nombre": "Ballantines",
+    "unidad": "Unidad",
+    "stock": -2.66
+  },
+  {
+    "id": 14876,
+    "nombre": "Ballantines 10",
+    "unidad": "Unidad",
+    "stock": 1.08
+  },
+  {
+    "id": 3578,
+    "nombre": "Ballantines light",
+    "unidad": "Unidad",
+    "stock": 1.0
+  },
+  {
+    "id": 87,
+    "nombre": "Black Label",
+    "unidad": "Unidad",
+    "stock": -0.6
+  },
+  {
+    "id": 4655,
+    "nombre": "Cardhu 12",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 14810,
+    "nombre": "Chivas Mizunara",
+    "unidad": "Unidad",
+    "stock": 0.8
+  },
+  {
+    "id": 3432,
+    "nombre": "Chivas regal12",
+    "unidad": "Unidad",
+    "stock": 0.08
+  },
+  {
+    "id": 244,
+    "nombre": "CUTTY SHARK",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 77,
+    "nombre": "Dyc",
+    "unidad": "Unidad",
+    "stock": 0.72
+  },
+  {
+    "id": 3557,
+    "nombre": "Dyc8",
+    "unidad": "Unidad",
+    "stock": 0.1
+  },
+  {
+    "id": 247,
+    "nombre": "FAMOUS GROUSE",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 228,
+    "nombre": "FOUR ROSES",
+    "unidad": "Unidad",
+    "stock": -1.8
+  },
+  {
+    "id": 4657,
+    "nombre": "glenfiddich 12",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 4658,
+    "nombre": "glenfiddich 15",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 11748,
+    "nombre": "Glenlivet 12",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 85,
+    "nombre": "Jack Daniels",
+    "unidad": "Unidad",
+    "stock": 0.48
+  },
+  {
+    "id": 4654,
+    "nombre": "Jameson",
+    "unidad": "Unidad",
+    "stock": 1.7
+  },
+  {
+    "id": 78,
+    "nombre": "JB",
+    "unidad": "Unidad",
+    "stock": -3.64
+  },
+  {
+    "id": 306,
+    "nombre": "JB 15",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 1354,
+    "nombre": "Jim Bean",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 3549,
+    "nombre": "Laphroaig 10",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 245,
+    "nombre": "MACALLAN",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 82,
+    "nombre": "Red Label",
+    "unidad": "Unidad",
+    "stock": -7.1
+  },
+  {
+    "id": 4656,
+    "nombre": "The Balvenie",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 3548,
+    "nombre": "The Glenrothes 12",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 83,
+    "nombre": "White Label",
+    "unidad": "Unidad",
+    "stock": 1.34
+  },
+  {
+    "id": 3619,
+    "nombre": "White label 8",
+    "unidad": "Unidad",
+    "stock": 0.0
+  },
+  {
+    "id": 4653,
+    "nombre": "Yellow Rose",
+    "unidad": "Unidad",
+    "stock": 0.0
+  }
+]

@@ -7,6 +7,7 @@ import cookieParser from "cookie-parser";
 import * as XLSX from "xlsx";
 import { db, sqlite, hashPassword, verifyPassword, createSession, getSession, deleteSession } from "./db";
 import { simularOCR, listarPlantillas, elegirPlantillaPorAspecto, PLANTILLAS } from "./services/ocr-simulado";
+import { procesarOCRMistral } from "./services/mistralOcr";
 import { buscarCandidatos, buscarMapeoExistente, normalizar } from "./services/mapeo";
 import { simularFactura, PLANTILLAS_FACTURA, listarPlantillasFactura } from "./services/facturaOcr";
 import { proponerConciliaciones, calcularDiscrepancias } from "./services/conciliador";
@@ -306,9 +307,12 @@ export async function registerRoutes(httpServer: Server, app: Express): Promise<
       }
     } catch { /* ignore */ }
 
+    const filePath = path.join(uploadsDir, file.filename);
+    const fileMimetype = file.mimetype;
     setTimeout(() => {
-      try { procesarOCRSimulado(albaranId, aspectRatio); }
-      catch (err) { console.error("[ocr-sim] error:", err); }
+      procesarOCR(albaranId, aspectRatio, filePath, fileMimetype).catch((err) =>
+        console.error("[ocr] error:", err)
+      );
     }, 2000 + Math.random() * 800);
     res.json({ id: albaranId, estado: "procesando" });
   });
@@ -1209,33 +1213,72 @@ export async function registerRoutes(httpServer: Server, app: Express): Promise<
 // =====================
 // Helper: procesado OCR
 // =====================
-function procesarOCRSimulado(albaranId: number, aspectRatio?: number) {
-  const plantilla = elegirPlantillaPorAspecto(aspectRatio, undefined);
-  const ocr = simularOCR(plantilla, aspectRatio);
-  sqlite.prepare("UPDATE albaranes SET proveedor=?, nif_proveedor=?, numero=?, fecha=?, total=?, plantilla_simulada=?, estado='pendiente' WHERE id = ?")
+// Unified OCR processor: uses Mistral OCR when MISTRAL_API_KEY is set and a
+// filePath is provided; otherwise falls back to the simulated OCR path.
+async function procesarOCR(
+  albaranId: number,
+  aspectRatio?: number,
+  filePath?: string,
+  mimetype?: string
+) {
+  let ocr: import("./services/ocr-simulado").OCRResult;
+
+  const useMistral = !!process.env.MISTRAL_API_KEY && !!filePath;
+  if (useMistral) {
+    try {
+      console.log(`[ocr-mistral] Procesando albarán ${albaranId} con Mistral OCR...`);
+      ocr = await procesarOCRMistral(filePath!, mimetype ?? "application/octet-stream");
+      console.log(`[ocr-mistral] Albarán ${albaranId} procesado OK — proveedor: ${ocr.proveedor}`);
+    } catch (err) {
+      console.error(`[ocr-mistral] Error en albarán ${albaranId}, usando OCR simulado como fallback:`, err);
+      const plantilla = elegirPlantillaPorAspecto(aspectRatio, undefined);
+      ocr = simularOCR(plantilla, aspectRatio);
+    }
+  } else {
+    const plantilla = elegirPlantillaPorAspecto(aspectRatio, undefined);
+    ocr = simularOCR(plantilla, aspectRatio);
+  }
+
+  sqlite
+    .prepare(
+      "UPDATE albaranes SET proveedor=?, nif_proveedor=?, numero=?, fecha=?, total=?, plantilla_simulada=?, estado='pendiente' WHERE id = ?"
+    )
     .run(ocr.proveedor, ocr.nif, ocr.numero, ocr.fecha, ocr.total, ocr.plantilla_simulada, albaranId);
 
-  const insLinea = sqlite.prepare(`INSERT INTO lineas_albaran (albaran_id, descripcion_proveedor, codigo_proveedor, cantidad, unidad, precio_unitario, total, producto_agora_id, estado_mapeo, candidatos_json, score_top, orden) VALUES (?,?,?,?,?,?,?,?,?,?,?,?)`);
+  const insLinea = sqlite.prepare(
+    `INSERT INTO lineas_albaran (albaran_id, descripcion_proveedor, codigo_proveedor, cantidad, unidad, precio_unitario, total, producto_agora_id, estado_mapeo, candidatos_json, score_top, orden) VALUES (?,?,?,?,?,?,?,?,?,?,?,?)`
+  );
 
   function esTapa(idAgora: number | null) {
     if (!idAgora) return 0;
-    const r = sqlite.prepare("SELECT es_tapa_cortesia FROM productos_agora WHERE id_agora = ?").get(idAgora) as any;
+    const r = sqlite
+      .prepare("SELECT es_tapa_cortesia FROM productos_agora WHERE id_agora = ?")
+      .get(idAgora) as any;
     return r?.es_tapa_cortesia === 1 ? 1 : 0;
   }
+
   const tx = sqlite.transaction(() => {
     ocr.lineas.forEach((l, idx) => {
       const existe = buscarMapeoExistente(ocr.proveedor, l.descripcion, l.codigo);
       if (existe) {
-        const r = insLinea.run(albaranId, l.descripcion, l.codigo, l.cantidad, l.unidad, l.precio_unitario, l.total, existe.producto_agora_id, "mapeada_exacta", null, 1.0, idx);
-        if (esTapa(existe.producto_agora_id)) sqlite.prepare("UPDATE lineas_albaran SET tapa_cortesia = 1 WHERE id = ?").run(Number(r.lastInsertRowid));
+        const r = insLinea.run(
+          albaranId, l.descripcion, l.codigo, l.cantidad, l.unidad,
+          l.precio_unitario, l.total, existe.producto_agora_id, "mapeada_exacta", null, 1.0, idx
+        );
+        if (esTapa(existe.producto_agora_id))
+          sqlite.prepare("UPDATE lineas_albaran SET tapa_cortesia = 1 WHERE id = ?").run(Number(r.lastInsertRowid));
         return;
       }
       const candidatos = buscarCandidatos(l.descripcion, 5, true);
       const top = candidatos[0]?.score || 0;
       const estado = top >= 0.7 ? "alta_confianza" : "pendiente";
       const productoSugerido = top >= 0.7 ? candidatos[0].id_agora : null;
-      const r = insLinea.run(albaranId, l.descripcion, l.codigo, l.cantidad, l.unidad, l.precio_unitario, l.total, productoSugerido, estado, JSON.stringify(candidatos), top, idx);
-      if (esTapa(productoSugerido)) sqlite.prepare("UPDATE lineas_albaran SET tapa_cortesia = 1 WHERE id = ?").run(Number(r.lastInsertRowid));
+      const r = insLinea.run(
+        albaranId, l.descripcion, l.codigo, l.cantidad, l.unidad,
+        l.precio_unitario, l.total, productoSugerido, estado, JSON.stringify(candidatos), top, idx
+      );
+      if (esTapa(productoSugerido))
+        sqlite.prepare("UPDATE lineas_albaran SET tapa_cortesia = 1 WHERE id = ?").run(Number(r.lastInsertRowid));
     });
   });
   tx();
